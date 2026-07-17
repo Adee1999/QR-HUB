@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QRHub | Free Customizable Offline QR Code Generator</title>
+    
+    <!-- Primary SEO Meta Tags -->
+    <meta name="title" content="QRHub | Free Customizable Offline QR Code Generator" />
+    <meta name="description" content="Generate beautiful, custom styled QR Codes instantly. Supports WiFi, WhatsApp, Facebook, vCard, Google Maps, event invites, and batch CSV creations completely offline inside your browser." />
+    <meta name="keywords" content="QR Code, QR Generator, Free QR, WiFi QR Code, Custom QR, vCard QR, QR Scanner, Batch QR, PWA, Offline QR" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://qrhub.io" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://qrhub.io/" />
+    <meta property="og:title" content="QRHub | Free Customizable Offline QR Code Generator" />
+    <meta property="og:description" content="Generate beautiful, custom styled QR Codes instantly. Supports WiFi, WhatsApp, vCard, and batch creations completely offline inside your browser." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://qrhub.io/" />
+    <meta property="twitter:title" content="QRHub | Free Customizable Offline QR Code Generator" />
+    <meta property="twitter:description" content="Generate beautiful, custom styled QR Codes instantly. Supports WiFi, WhatsApp, vCard, and batch creations completely offline inside your browser." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- PWA & Mobile Icons -->
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=192&q=80" />
+
+    <!-- Google Web Fonts (Inter + Space Grotesk + JetBrains Mono) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Schema.org JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "QRHub",
+        "operatingSystem": "All",
+        "applicationCategory": "DesignApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free, highly customizable, and completely offline QR Code generator for Wi-Fi, vCards, social links, text, emails and more.",
+        "browserRequirements": "Requires HTML5 Canvas and JavaScript"
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- PWA Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((reg) => console.log('Service Worker registered successfully:', reg.scope))
+            .catch((err) => console.error('Service Worker registration failed:', err));
+        });
+      }
+    </script>
+  </body>
+</html>
+

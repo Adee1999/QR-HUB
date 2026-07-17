@@ -1,0 +1,6 @@
+{
+  "name": "QRHub",
+  "description": "Modern, offline-first QR Code generator, scanner, designer, and customizer with instant live previews.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
